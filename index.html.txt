@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kalana Travels - Explore Sri Lanka & The World with premium tour packages and services">
+    <title>Kalana Travels - Explore Sri Lanka & The World</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen" class="loading-screen">
+        <div class="loader-content">
+            <div class="loader-globe">
+                <i class="fas fa-globe-americas"></i>
+            </div>
+            <p>Loading your journey...</p>
+        </div>
+    </div>
+
+    <!-- Dark Mode Toggle -->
+    <button id="dark-mode-toggle" class="dark-mode-toggle" aria-label="Toggle dark mode">
+        <i class="fas fa-moon"></i>
+    </button>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <nav class="navbar" role="navigation" aria-label="Main navigation">
+            <div class="nav-container">
+                <a href="#home" class="logo">
+                    <i class="fas fa-compass"></i>
+                    <span>Kalana Travels</span>
+                </a>
+                
+                <button class="mobile-menu-toggle" aria-label="Toggle mobile menu" aria-expanded="false">
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                </button>
+                
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="#home" data-en="Home" data-si="මුල් පිටුව" data-ta="முகப்பு">Home</a></li>
+                    <li><a href="#destinations" data-en="Destinations" data-si="ගමනාන්ත" data-ta="இடங்கள்">Destinations</a></li>
+                    <li><a href="#packages" data-en="Packages" data-si="පැகேජ" data-ta="தொகுப்புகள்">Packages</a></li>
+                    <li><a href="#hotels" data-en="Hotels" data-si="හෝටල්" data-ta="விடுதிகள்">Hotels</a></li>
+                    <li><a href="#services" data-en="Services" data-si="සේවා" data-ta="சேவைகள்">Services</a></li>
+                    <li><a href="#blog" data-en="Blog" data-si="බ්ලොග්" data-ta="வலைப்பதிவு">Blog</a></li>
+                    <li><a href="#reviews" data-en="Reviews" data-si="සමාලෝචන" data-ta="விமர்சனங்கள்">Reviews</a></li>
+                    <li><a href="#contact" data-en="Contact" data-si="සම්බන්ධ වන්න" data-ta="தொடர்பு">Contact</a></li>
+                    <li class="nav-cta">
+                        <button class="btn-primary book-now-btn" data-en="Book Now" data-si="දැන් බුක් කරන්න" data-ta="இப்போது பதிவு">Book Now</button>
+                    </li>
+                </ul>
+                
+                <div class="language-selector">
+                    <select id="language-select" aria-label="Select language">
+                        <option value="en">English</option>
+                        <option value="si">සිංහල</option>
+                        <option value="ta">தமிழ்</option>
+                    </select>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero" aria-label="Hero section">
+        <div class="hero-slider">
+            <div class="hero-slide active" style="background-image: url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1920&h=1080&fit=crop')"></div>
+            <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=1920&h=1080&fit=crop')"></div>
+            <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?w=1920&h=1080&fit=crop')"></div>
+            <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=1920&h=1080&fit=crop')"></div>
+        </div>
+        
+        <div class="floating-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+        
+        <div class="hero-content">
+            <h1 class="hero-title">Explore Sri Lanka & The World with Kalana Travels</h1>
+            <p class="hero-subtitle">Your premium gateway to unforgettable journeys</p>
+            <div class="hero-buttons">
+                <button class="btn-primary view-packages-btn">View Packages</button>
+                <button class="btn-secondary plan-trip-btn">Plan My Trip</button>
+            </div>
+        </div>
+        
+        <div class="hero-controls">
+            <button class="hero-prev" aria-label="Previous slide">‹</button>
+            <button class="hero-next" aria-label="Next slide">›</button>
+        </div>
+        
+        <div class="hero-dots">
+            <button class="dot active" aria-label="Go to slide 1"></button>
+            <button class="dot" aria-label="Go to slide 2"></button>
+            <button class="dot" aria-label="Go to slide 3"></button>
+            <button class="dot" aria-label="Go to slide 4"></button>
+        </div>
+    </section>
+
+    <!-- Trip Finder -->
+    <section id="trip-finder" class="trip-finder" aria-label="Trip finder">
+        <div class="container">
+            <h2 class="section-title">Find Your Perfect Trip</h2>
+            <div class="trip-finder-form">
+                <div class="form-group">
+                    <label for="destination-select">Destination</label>
+                    <select id="destination-select">
+                        <option value="">Any Destination</option>
+                        <option value="srilanka">Sri Lanka</option>
+                        <option value="international">International</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="budget-range">Budget Range: $<span id="budget-value">5000</span></label>
+                    <input type="range" id="budget-range" min="500" max="20000" value="5000" step="100">
+                </div>
+                
+                <div class="form-group">
+                    <label for="travel-date">Travel Date</label>
+                    <input type="date" id="travel-date">
+                </div>
+                
+                <div class="form-group">
+                    <label for="travelers-count">Travelers</label>
+                    <input type="number" id="travelers-count" min="1" max="20" value="2">
+                </div>
+                
+                <div class="form-group full-width">
+                    <label>Travel Style</label>
+                    <div class="travel-style-tags">
+                        <button class="style-tag" data-style="beach">Beach</button>
+                        <button class="style-tag" data-style="nature">Nature</button>
+                        <button class="style-tag" data-style="culture">Culture</button>
+                        <button class="style-tag" data-style="adventure">Adventure</button>
+                        <button class="style-tag" data-style="luxury">Luxury</button>
+                        <button class="style-tag" data-style="budget">Budget</button>
+                    </div>
+                </div>
+                
+                <button class="btn-primary find-trip-btn">Find My Trip</button>
+            </div>
+            
+            <div id="trip-results" class="trip-results"></div>
+        </div>
+    </section>
+
+    <!-- Destinations -->
+    <section id="destinations" class="destinations" aria-label="Featured destinations">
+        <div class="container">
+            <h2 class="section-title">Featured Destinations</h2>
+            <div class="destinations-grid" id="destinations-grid">
+                <!-- Populated by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Packages -->
+    <section id="packages" class="packages" aria-label="Travel packages">
+        <div class="container">
+            <h2 class="section-title">Travel Packages</h2>
+            
+            <div class="packages-toggle">
+                <button id="person-toggle" class="toggle-btn active">Per Person</button>
+                <button id="group-toggle" class="toggle-btn">Per Group</button>
+            </div>
+            
+            <div class="packages-grid" id="packages-grid">
+                <!-- Populated by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Hotels -->
+    <section id="hotels" class="hotels" aria-label="Featured hotels">
+        <div class="container">
+            <h2 class="section-title">Featured Hotels</h2>
+            
+            <div class="hotel-filters">
+                <select id="hotel-location-filter">
+                    <option value="">All Locations</option>
+                    <option value="srilanka">Sri Lanka</option>
+                    <option value="maldives">Maldives</option>
+                    <option value="dubai">Dubai</option>
+                    <option value="thailand">Thailand</option>
+                </select>
+                
+                <select id="hotel-price-filter">
+                    <option value="">Any Price</option>
+                    <option value="budget">Budget ($<100)</option>
+                    <option value="mid">Mid Range ($100-300)</option>
+                    <option value="luxury">Luxury ($>300)</option>
+                </select>
+                
+                <select id="hotel-rating-filter">
+                    <option value="">Any Rating</option>
+                    <option value="5">5 Stars</option>
+                    <option value="4">4+ Stars</option>
+                    <option value="3">3+ Stars</option>
+                </select>
+            </div>
+            
+            <div class="hotels-carousel" id="hotels-carousel">
+                <!-- Populated by JS -->
+            </div>
+            
+            <div class="carousel-controls">
+                <button class="carousel-prev" aria-label="Previous hotels">‹</button>
+                <button class="carousel-next" aria-label="Next hotels">›</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="services" aria-label="Our services">
+        <div class="container">
+            <h2 class="section-title">Our Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-passport"></i>
+                    </div>
+                    <h3>Visa Assistance</h3>
+                    <p>Complete visa support for all destinations</p>
+                    <button class="btn-secondary service-btn" data-service="visa">Learn More</button>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-car"></i>
+                    </div>
+                    <h3>Airport Pickup</h3>
+                    <p>Reliable transfers in all major cities</p>
+                    <button class="btn-secondary service-btn" data-service="pickup">Book Transfer</button>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-map-marked-alt"></i>
+                    </div>
+                    <h3>Custom Tours</h3>
+                    <p>Tailor-made itineraries just for you</p>
+                    <button class="btn-secondary service-btn" data-service="custom">Plan Custom</button>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Tour Guides</h3>
+                    <p>Expert local guides in every destination</p>
+                    <button class="btn-secondary service-btn" data-service="guides">Find Guide</button>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-car-rear"></i>
+                    </div>
+                    <h3>Vehicle Rental</h3>
+                    <p>Cars, vans, and luxury vehicles</p>
+                    <button class="btn-secondary service-btn" data-service="rental">View Fleet</button>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Travel Insurance</h3>
+                    <p>Comprehensive coverage for peace of mind</p>
+                    <button class="btn-secondary service-btn" data-service="insurance">Get Quote</button>
+                </div>
+            </div>
+            
+            <div class="services-cta">
+                <button class="btn-primary whatsapp-btn">
+                    <i class="fab fa-whatsapp"></i> Talk to an Agent
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog -->
+    <section id="blog" class="blog" aria-label="Travel blog">
+        <div class="container">
+            <h2 class="section-title">Travel Tips & Blog</h2>
+            
+            <div class="blog-filters">
+                <button class="blog-filter active" data-category="all">All</button>
+                <button class="blog-filter" data-category="tips">Tips</button>
+                <button class="blog-filter" data-category="budget">Budget</button>
+                <button class="blog-filter" data-category="culture">Culture</button>
+                <button class="blog-filter" data-category="food">Food</button>
+                <button class="blog-filter" data-category="safety">Safety</button>
+                <button class="blog-filter" data-category="visa">Visa</button>
+            </div>
+            
+            <div class="blog-grid" id="blog-grid">
+                <!-- Populated by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews -->
+    <section id="reviews" class="reviews" aria-label="Customer reviews">
+        <div class="container">
+            <h2 class="section-title">What Our Travelers Say</h2>
+            
+            <div class="reviews-slider" id="reviews-slider">
+                <!-- Populated by JS -->
+            </div>
+            
+            <div class="reviews-controls">
+                <button class="reviews-prev" aria-label="Previous reviews">‹</button>
+                <button class="reviews-next" aria-label="Next reviews">›</button>
+            </div>
+            
+            <div class="add-review-form">
+                <h3>Add Your Review</h3>
+                <form id="review-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="review-name">Your Name</label>
+                            <input type="text" id="review-name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="review-destination">Destination</label>
+                            <input type="text" id="review-destination" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Rating</label>
+                        <div class="star-rating-input">
+                            <button type="button" data-rating="1"><i class="fas fa-star"></i></button>
+                            <button type="button" data-rating="2"><i class="fas fa-star"></i></button>
+                            <button type="button" data-rating="3"><i class="fas fa-star"></i></button>
+                            <button type="button" data-rating="4"><i class="fas fa-star"></i></button>
+                            <button type="button" data-rating="5"><i class="fas fa-star"></i></button>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="review-message">Your Message</label>
+                        <textarea id="review-message" rows="4" required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn-primary">Submit Review</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="faq" aria-label="Frequently asked questions">
+        <div class="container">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <div class="faq-accordion" id="faq-accordion">
+                <!-- Populated by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact" aria-label="Contact us">
+        <div class="container">
+            <h2 class="section-title">Get in Touch</h2>
+            
+            <div class="contact-grid">
+                <div class="contact-form-container">
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <label for="contact-name">Full Name</label>
+                            <input type="text" id="contact-name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="contact-email">Email Address</label>
+                            <input type="email" id="contact-email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="contact-phone">Phone Number</label>
+                            <input type="tel" id="contact-phone">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="contact-subject">Subject</label>
+                            <select id="contact-subject" required>
+                                <option value="">Select a subject</option>
+                                <option value="booking">Booking Inquiry</option>
+                                <option value="custom">Custom Tour</option>
+                                <option value="support">Support</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="contact-message">Message</label>
+                            <textarea id="contact-message" rows="5" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn-primary">Send Message</button>
+                    </form>
+                </div>
+                
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <strong>Our Location</strong>
+                            <p>Colombo, Sri Lanka</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <strong>Phone</strong>
+                            <p>+94 77 123 4567</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <strong>Email</strong>
+                            <p>hello@kalanatravels.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fab fa-whatsapp"></i>
+                        <div>
+                            <strong>WhatsApp</strong>
+                            <p>+94 77 123 4567</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-actions">
+                        <button class="btn-secondary whatsapp-btn">
+                            <i class="fab fa-whatsapp"></i> WhatsApp Us
+                        </button>
+                        <button class="btn-secondary email-btn">
+                            <i class="fas fa-envelope"></i> Email Us
+                        </button>
+                        <button class="btn-secondary call-btn">
+                            <i class="fas fa-phone"></i> Call Now
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="map-container">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3960.798884172366!2d79.8587523153905!3d6.927079994994964!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ae25925b8fe1d5b%3A0x5f34438a85d5c0f!2sColombo%2C%20Sri%20Lanka!5e0!3m2!1sen!2s!4v1234567890" 
+                    width="100%" 
+                    height="450" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <i class="fas fa-compass"></i>
+                        <span>Kalana Travels</span>
+                    </div>
+                    <p>Your trusted partner for premium travel experiences in Sri Lanka and around the world.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#destinations">Destinations</a></li>
+                        <li><a href="#packages">Packages</a></li>
+                        <li><a href="#hotels">Hotels</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#blog">Travel Blog</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <ul class="footer-links">
+                        <li><a href="#faq">FAQ</a></li>
+                        <li><a href="#contact">Contact Us</a></li>
+                        <li><a href="#">Booking Terms</a></li>
+                        <li><a href="#">Cancellation Policy</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe for exclusive deals and travel tips</p>
+                    <form id="newsletter-form" class="newsletter-form">
+                        <input type="email" placeholder="Enter your email" required>
+                        <button type="submit" class="btn-primary">Subscribe</button>
+                    </form>
+                    <p class="newsletter-success" style="display:none; color:var(--success-color); margin-top:10px;">
+                        Thank you for subscribing!
+                    </p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Kalana Travels. All rights reserved. | Made with <i class="fas fa-heart"></i> in Sri Lanka</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modals -->
+    <!-- Destination Modal -->
+    <div id="destination-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="destination-modal-title" style="display:none;">
+        <div class="modal-backdrop" data-close-modal></div>
+        <div class="modal-content modal-lg">
+            <button class="modal-close" data-close-modal aria-label="Close modal">&times;</button>
+            <div id="destination-modal-body">
+                <!-- Populated by JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Booking Modal -->
+    <div id="booking-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="booking-modal-title" style="display:none;">
+        <div class="modal-backdrop" data-close-modal></div>
+        <div class="modal-content">
+            <button class="modal-close" data-close-modal aria-label="Close modal">&times;</button>
+            <h2 id="booking-modal-title">Book Your Package</h2>
+            <div id="booking-modal-body">
+                <!-- Populated by JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Blog Modal -->
+    <div id="blog-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="blog-modal-title" style="display:none;">
+        <div class="modal-backdrop" data-close-modal></div>
+        <div class="modal-content modal-lg">
+            <button class="modal-close" data-close-modal aria-label="Close modal">&times;</button>
+            <div id="blog-modal-body">
+                <!-- Populated by JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notifications Container -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
